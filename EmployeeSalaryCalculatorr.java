@@ -61,7 +61,7 @@ public class EmployeeSalaryCalculatorr {
 
         System.out.println("-------------------------------");
 
-        System.out.println("Net Salary: " + net);
+        System.out.println("Net Salary: Rs.%.2f%n" + net);
 
         sc.close();
     }
